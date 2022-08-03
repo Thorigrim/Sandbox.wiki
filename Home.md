@@ -12,13 +12,17 @@
 * Required Engine Features
 * Technical Requirements
 ### game logic
-* quests
-* plots & subplots
-* planting
-* growth
-* money
-* solar
-* 
+* Quests
+* Plots & Subplots
+* Creating Crops & Solar Panels
+* Growing Crops & Quality
+* Solar Production
+* Turns & Turn Banners
+* Farmhouse Upgrades
+* Plot Expansion
+* Water
+* Game Completion
+
 ## style
 ### 2D
 * Moodboards

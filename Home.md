@@ -5,7 +5,7 @@
 * Checklist of phases. As completed, link to section in Wiki
 * Client Requirements & Objectives
 ## TECH
-### Basics
+### Fundamentals
 * Camera Behavior
 * Controls
 * Macro Navigation

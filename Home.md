@@ -1,17 +1,17 @@
 # Welcome to the Agrivoltaics Game wiki!
 
-## general information
+## GENERAL INFORMATION
 * Logos, Game Name, Production Timeline
 * Checklist of phases. As completed, link to section in Wiki
 * Client Requirements & Objectives
-## tech
-### basics
+## TECH
+### Basics
 * Camera Behavior
 * Controls
 * Macro Navigation
 * Required Engine Features
 * Technical Requirements
-### game logic
+### Game Logic
 * Quests
 * Plots & Subplots
 * Creating Crops & Solar Panels
@@ -23,7 +23,7 @@
 * Water
 * Game Completion
 
-## style
+## STYLE
 ### 2D
 * Moodboards
 * Concept Art
@@ -33,8 +33,9 @@
 * Prop Requirements
 * Plant Requirements
 * Environment
-## content
-### walkthrough
+
+## CONTENT
+### Walkthrough
 * Start screen
 * Welcome screen
 * New Turn banner

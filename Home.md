@@ -1,6 +1,6 @@
 # Welcome to the Agrivoltaics Game wiki!
 
-# Outline
+## general information
 * Logos, Game Name, Production Timeline
 * Checklist of phases. As completed, link to section in Wiki
 * Client Requirements & Objectives

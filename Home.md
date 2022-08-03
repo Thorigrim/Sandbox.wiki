@@ -12,18 +12,39 @@
 * Required Engine Features
 * Technical Requirements
 ### game logic
+* quests
+* plots & subplots
+* planting
 * growth
 * money
-* quests
 * solar
-* plots & subplots
 * 
 ## style
 ### 2D
 * Moodboards
 * Concept Art
 * UI Kit
+* Wireframe
 ### 3D
 * Prop Requirements
 * Plant Requirements
 * Environment
+## content
+### walkthrough
+* Start screen
+* Welcome screen
+* New Turn banner
+* Quest Log
+* Plot Inspection
+* Sub-plot Inspection
+* Crops & Growth & Value
+* Crop Watering
+* Crop Info
+* Simulate Week
+* Solar Panels & Value
+* Solar Panel Cleaning
+* Solar Panel Info
+* Water System
+* Farmhouse Upgrade
+* Purchase Plot
+* Win/Loss Statistics
